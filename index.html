@@ -18,14 +18,12 @@
   <meta property="og:url" content="https://www.danieldiazfisioterapeuta.es">
   <meta property="og:locale" content="es_ES">
 
-  <!--Preconnect a CDNs externos-->
   <link rel="icon" type="image/png" sizes="42x42" href="./media/logo.png">
   <link rel="stylesheet" href="./css/tokens.css">
   <link rel="stylesheet" href="./css/index.css">
   <title>Fisioterapia y Osteopatía en Alcorcón, Madrid | Daniel Díaz</title>
 
   <!--Datos estructurados-->
-
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -46,10 +44,17 @@
         "https://www.instagram.com/danieldiazfisioterapeuta"
       ]
     }
-</script>
+  </script>
 </head>
 
 <body>
+  <!-- Iconos reutilizables (no se ven: solo se definen) -->
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <symbol id="icono-estrella" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
+    </symbol>
+  </svg>
   <!--Header de la página-->
   <header class="site-header">
     <div class="container-header-inner">
@@ -57,82 +62,242 @@
       <div class="title-group">
         <img src="./media/logo.png" alt="Logo de Daniel Díaz Fisioterapeuta y Osteópata" class="logo">
         <div class="title-subgroup">
-          <h1 class="title">FISIOTERAPIA DANIEL DIAZ</h1>
+          <p class="title">FISIOTERAPIA DANIEL DIAZ</p>
           <p class="subtext">Fisioterapia y osteopatía</p>
         </div>
       </div>
+
+      <!--Botón hamburguesa (fuera del nav)-->
       <button class="nav__toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menú">
         <span class="nav__bar"></span>
         <span class="nav__bar"></span>
         <span class="nav__bar"></span>
       </button>
+
       <!--Navegación principal-->
-      <nav class="nav" aria-label="Navegación Principal">
+      <nav class="nav" aria-label="Navegación principal">
         <ul id="nav-menu" class="nav__list">
-          <li><a href="#Sobre-mi" class="nav__link">Sobre mí</a></li>
+          <li><a href="#main-page" class="nav__link">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav__link">Sobre mí</a></li>
+          <li><a href="#informacionSesion" class="nav__link">¿Cómo trabajamos?</a></li>
           <li><a href="#tratamientos" class="nav__link">Tratamientos</a></li>
-          <li><a href="#preguntas" class="nav__link">Preguntas</a></li>
-          <li><a href="#contacto" class="nav__link nav--link--cta">Contacto</a></li>
+          <li><a href="#reseñas" class="nav__link">Reseñas</a></li>
+          <li><a href="#contacto" class="nav__link nav__link--cta">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
+
   <main>
     <!--Página Principal-->
-    <section class="main-page">
-      <!--Imágen del logo corporativo-->
-      <div class="foto-wraper">
-        <img src="./media/logo.png" alt="Imágen del logo Corporativo">
-      </div>
-      <!--Texto principal-->
-      <div class="main-page-content">
-        <p class="tercer-titulo">Fisioterapia y Osteopatía en Alcorcón</p>
-        <h2 class="texto-principal">No trato síntomas, <span class="texto-subPrincipal">trato personas</span></h2>
-        <p class="main-page-text">Tratamiento de dolor de espalda, cervicales, migrañas y
-          molestias digestivas con una visión global del cuerpo.
-          Buscamos el origen para que el alivio dure.
-        </p>
-      </div>
-      <!--Botones-->
-      <!-- Botones -->
-      <div class="botones-container">
-        <a href="https://calendar.app.google/JFKUPVoDzNPNGmWM6" class="btn pedirCita" target="_blank"
-          rel="noopener noreferrer">
-          <svg class="btn__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
-            stroke-width="1.5" stroke="currentColor">
-            <!-- aquí va tu <path> del calendario, sin cambios -->
-          </svg>
-          Reserva tu cita
-        </a>
+    <section class="main-page" id="main-page">
 
-        <a href="https://wa.me/34640302917" class="btn botonWhatsApp" target="_blank" rel="noopener noreferrer">
-          <svg class="btn__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <!-- aquí van tus 3 <path> de WhatsApp, sin cambios -->
+      <!--Logo animado (en escritorio va a la derecha)-->
+      <div class="foto-wraper">
+        <video class="logo-video" src="./media/video/logo_animado.mp4" poster="./media/video/logo-final.png" autoplay
+          muted playsinline preload="auto" width="1080" height="1080" aria-hidden="true">
+        </video>
+
+        <a href="#reseñas" class="opiniones-badge">
+          <svg class="opiniones-badge__icono" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 17l-5 3l1.5 -6.5l-5 -4l6.75 -.5l2.25 -6l2.25 6l6.75 .5l-5 4l1.5 6.5z" />
           </svg>
-          Escríbeme por WhatsApp
+
+          <span class="opiniones-badge__contenido">
+            <span class="opiniones-badge__texto">5,0 en Google · Ver reseñas</span>
+            <span class="opiniones-badge__estrellas" aria-hidden="true">
+              <svg>
+                <use href="#icono-estrella" />
+              </svg>
+              <svg>
+                <use href="#icono-estrella" />
+              </svg>
+              <svg>
+                <use href="#icono-estrella" />
+              </svg>
+              <svg>
+                <use href="#icono-estrella" />
+              </svg>
+              <svg>
+                <use href="#icono-estrella" />
+              </svg>
+            </span>
+          </span>
         </a>
       </div>
+
+      <!--Columna de texto (en escritorio va a la izquierda)-->
+      <div class="hero-texto">
+
+        <!--Texto principal-->
+        <div class="main-page-content">
+          <p class="antetitulo">Fisioterapia y osteopatía en Alcorcón</p>
+          <h1 class="texto-principal">
+            No trato síntomas,
+            <span class="texto-subPrincipal">trato personas</span>
+          </h1>
+          <p class="main-page-text">Tratamiento de dolor de espalda, cervicales, migrañas y
+            molestias digestivas con una visión global del cuerpo.
+            Buscamos el origen para que el alivio dure.
+          </p>
+        </div>
+
+        <!--Botones-->
+        <div class="botones-container">
+          <a href="https://calendar.app.google/JFKUPVoDzNPNGmWM6" class="btn pedirCita" target="_blank"
+            rel="noopener noreferrer">
+            <svg class="btn__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+              stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+            </svg>
+            Reserva tu cita
+          </a>
+
+          <a href="https://wa.me/34640302917" class="btn botonWhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg class="btn__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+              <path
+                d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+            </svg>
+            Escríbeme por WhatsApp
+          </a>
+        </div>
+
+        <!--Sellos de confianza-->
+        <ul class="badges">
+          <li class="badge">
+            <svg class="badge__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+              viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+            </svg>
+            Colegiado nº 8214
+          </li>
+          <li class="badge">
+            <svg class="badge__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+              viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+            </svg>
+            Clínica Ensana
+          </li>
+          <li class="badge">
+            <svg class="badge__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+              viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+            </svg>
+            Certificado de Excelencia 2024
+          </li>
+        </ul>
       </div>
-      <!--Tarjetas-->
+
+      <!--Tarjetas (ocupan las dos columnas en escritorio)-->
       <ul class="cards">
         <li class="card">
-          <img class="card__icon" src="./media/iconos/eye.svg" alt="Icono de ojo" width="24" height="24">
-          <h2 class="card__title">Visión Global</h2>
+          <img class="card__icon" src="./media/iconos/eye.svg" alt="" width="24" height="24">
+          <h2 class="card__title">Visión global</h2>
           <p class="card__text">Cada sistema del cuerpo se relaciona. Tratamos el origen, no el síntoma.</p>
         </li>
         <li class="card">
-          <img class="card__icon" src="./media/iconos/heart.svg" alt="Icono de corazón" width="24" height="24">
-          <h2 class="card__title">Trato Cercano</h2>
-          <p class="card__text">Escuchar es parte de la terapia, Sesiones personalizadas y sin prisas</p>
+          <img class="card__icon" src="./media/iconos/heart.svg" alt="" width="24" height="24">
+          <h2 class="card__title">Trato cercano</h2>
+          <p class="card__text">Escuchar es parte de la terapia. Sesiones personalizadas y sin prisas.</p>
         </li>
         <li class="card">
-          <img class="card__icon" src="./media/iconos/academic.svg" alt="Icono de birrete" width="24" height="24">
+          <img class="card__icon" src="./media/iconos/academic.svg" alt="" width="24" height="24">
           <h2 class="card__title">Formación continua</h2>
           <p class="card__text">Fisioterapia avanzada y osteopatía para abordar cada caso con rigor.</p>
         </li>
       </ul>
     </section>
+    <!-- Separador entre secciones con el mismo fondo -->
+    <div class="section-divider" aria-hidden="true">
+      <svg class="section-divider__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+      </svg>
+    </div>
+    <!--Sección Sobre Mí-->
+    <section class="sobre-mi" id="sobre-mi">
+      <div class="imagenSobreMi">
+        <img src="./media/iconos/sobre-mi-placeholder.webp" alt="Imagen Temporal de la sección Sobre Mí" height="400"">
+      </div>
+      <div class=" contenidoSobreMi">
+        <!--Título y Texto-->
+        <p id="tituloSobreMi">SOBRE MÍ</p>
+        <h2>Daniel Díaz, fisioterapia y osteopatía</h2>
+        <p>Soy Diplomado en Fisioterapia. Llevo años acompañando a pacientes en su proceso de recuperación <br>
+          y mejora de su calidad de vida, siempre con una visión humana, cercana y comprometida.
+        </p>
+        <p>Mi formación contínua en osteopatía y fisioterapia avanzada me permite abordar cada caso de forma global y
+          personalizada.ç
+        </p>
+
+        <!-- Texto Resaltado -->
+
+        <div class="textoResaltado">
+          <p>Ayudo a personas con dolor crónico y molestias intestinales a recuperar su Bienestar.</p>
+        </div>
+
+        <!--Datos Extras-->
+
+        <div class="datosExtras">
+          <p>8214 <br> <span>Nº de colegiado</span></p>
+          <p>2024 <br> <span>Certificado de Excelencia</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--Primera Sesión-->
+    <div class="section-divider" aria-hidden="true">
+      <svg class="section-divider__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+      </svg>
+    </div>
+
+    <!--Sección de primera sesión-->
+
+    <section class="primeraVisita" id="informacionSesion">
+      <p id="tituloSobreMi">TU PRIMERA VISITA</p>
+      <h2>¿Cómo es tu primera Sesión?</h2>
+      <p>Sin sorpresas: así trabajamos desde el primer día.</p>
+
+      <!--Tarjetas de la primera sesión-->
+      <ul class="cards">
+        <li class="cardSesion">
+          <p class="badge__number numero-paso">01</p>
+          <h2 class="card__title">Valoración</h2>
+          <p class="card__text">Hablamos de tu historia,
+            tus síntomas y día a día y hacemos una exploración
+            completa para encontrar el origen.</p>
+
+        </li>
+        <li class="cardSesion">
+          <p class="badge__number numero-paso">02</p>
+          <h2 class="card__title">Tratamiento</h2>
+          <p class="card__text">Terapia adaptada a tí, explicándote en todo momento
+            lo que hacemos y por qué.
+          </p>
+        </li>
+        <li class="cardSesion">
+          <p class="badge__number numero-paso">03</p>
+          <h2 class="card__title">Pautas y Tratamiento</h2>
+          <p class="card__text">Te llevarás recomendaciones personalizadas para mantener los resultados a largo plazo.
+          </p>
+        </li>
+      </ul>
+    </section>
+    <!-- Separador entre secciones con el mismo fondo -->
+    <div class="section-divider" aria-hidden="true">
+      <svg class="section-divider__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+      </svg>
+    </div>
   </main>
   <script src="./js/index.js"></script>
 </body>
