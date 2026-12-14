@@ -205,10 +205,83 @@ html {
     border-radius: 20px;
 }
 
-.foto-wraper img {
+/* Logo animado */
+.foto-wraper {
+    position: relative;          /* referencia para colocar el badge */
+    width: 100%;
+    max-width: 280px;            /* el wrapper mide lo mismo que el vídeo */
+    margin-inline: auto;
+}
+
+.logo-video {
     display: block;
+    width: 100%;
+    height: auto;
     border-radius: var(--radius-md);
-    box-shadow: var(--shadow-sm);
+}
+
+/* Badge de opiniones (esquina inferior izquierda del vídeo) */
+.opiniones-badge {
+    position: absolute;
+    left: -0.75rem;              /* sobresale un poco del vídeo */
+    bottom: -0.75rem;
+    z-index: 1;                  /* encima del vídeo, por debajo del header */
+    opacity: 0.95;
+    pointer-events: auto;        /* permite hacer clic en el badge */
+
+    display: flex;               /* NIVEL 1: fila → icono | contenido */
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+
+    color: var(--color-ink);
+    text-decoration: none;
+    text-align: left;
+    background-color: transparent; /* para que el fondo del vídeo se vea */
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.opiniones-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.opiniones-badge:focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+}
+
+.opiniones-badge__icono {
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+    color: var(--color-brand-deep);
+}
+
+.opiniones-badge__contenido {
+    display: flex;               /* NIVEL 2: columna → texto arriba, estrellas abajo */
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.opiniones-badge__texto {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.2;
+}
+
+.opiniones-badge__estrellas {
+    display: flex;               /* NIVEL 3: fila → las 5 estrellas */
+    gap: 2px;
+    color: #FBBC04;              /* amarillo Google: lo heredan las estrellas */
+}
+
+.opiniones-badge__estrellas svg {
+    width: 0.875rem;
+    height: 0.875rem;
 }
 
 /* ---------- Textos ---------- */
@@ -306,6 +379,40 @@ html {
     border: 1px solid var(--color-line);
 }
 
+/* ---------- Sellos de confianza (píldoras) ---------- */
+
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2);
+    margin: 5px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--font-size-sm);
+    line-height: 1;
+    color: var(--color-ink);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-white);
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-sm);
+}
+
+.badge__icon {
+    width: 1.1em;
+    height: 1.1em;
+    flex-shrink: 0;
+    color: var(--color-brand-deep); /*El tick en verde. El texto se queda en ink*/
+    stroke-width: 2.5; /*Más grueso para que se vea a tamaño pequeño*/
+}
+
 /* ---------- Tarjetas ---------- */
 
 .cards {
@@ -361,3 +468,313 @@ html {
     color: var(--color-muted);
 }
 
+.reseñas {
+    position: absolute;
+    bottom: 240px;
+    left: 40px;
+}
+.distribucionReseñas {
+    display:block;
+}
+
+/*Separador entre secciones*/
+.section-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  color: var(--color-brand-deep);   /* color del icono (currentColor) */
+}
+
+/* Las dos líneas a los lados del icono */
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  width: clamp(48px, 10vw, 96px);
+  height: 2px;
+  background-color: var(--color-brand);
+  border-radius: 2px;
+}
+
+.section-divider__icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+/*Sección Sobre Mí*/
+
+.sobre-mi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+    padding: var(--space-8) var(--container-gutter);
+    text-align: center;
+    background: var(--color-mint);
+    border-radius: 20px;
+}
+
+#tituloSobreMi {
+    color: var(--color-brand);
+}
+
+.contenidoSobreMi {
+    max-width: 40ch;                /* unos 40 caracteres por línea: se lee mejor */
+    margin: var(--space-4) auto 0;
+    font-size: var(--font-size-base);
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+.textoResaltado { /*Configuramos la línea vertical*/
+    border-left: 3px solid var(--color-brand);
+    padding-left: var(--space-4);
+    color: var(--color-brand-deep);
+    font-weight: var(--font-weight-semibold);
+}
+
+.textoResaltado p {
+    margin: 0;
+}
+
+.datosExtras {
+    display: flex;
+    justify-content:center;
+    gap: var(--space-6);
+    margin-top: var(--space-4);
+    color: var(--color-brand);
+}
+
+.datosExtras span {
+    font-size: var(--font-size-xs);
+    color: var(--color-muted);
+}
+
+/* ---------- Primera Sesión ---------- */
+.primeraVisita {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1) var(--container-gutter);
+    text-align: center;
+    background: var(--color-mint);
+    border-radius: var(--radius-lg);
+}
+.primeraVisita h2 {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-extrabold);
+    font-size: var(--font-size-h3);
+    line-height: var(--line-height-tight);
+    letter-spacing: var(--letter-spacing-tight);
+    color: var(--color-ink);
+}
+
+.primeraVisita p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+.cardSesion {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: var(--space-1);
+    padding: var(--space-1) var(--container-gutter);
+    text-align: start;
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+}
+
+.badge__number {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: var(--font-weight-extrabold);
+    font-size: var(--font-size-h3);
+    line-height: var(--line-height-tight);
+    font-variant-numeric: tabular-nums; /* para que los números tengan el mismo ancho */
+}
+
+.badge__number.numero-paso {
+    color: var(--color-brand-deep);
+}
+
+/* ========== TABLETS, PORTÁTILES Y SOBREMESA ========== */
+
+@media (min-width: 768px) {
+    /* --- Header --- */
+    .container-header-inner {
+        flex-wrap: nowrap;          /* en escritorio, todo en una fila */
+        column-gap: var(--space-5);
+        padding-inline: var(--space-5);
+    }
+
+    .logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .subtext {
+        font-size: var(--font-size-xs);
+    }
+
+    .nav__toggle {
+        display: none;
+    }
+
+    .nav {
+        flex-basis: auto;           /* el nav mide lo que mide su contenido */
+    }
+
+    .nav__list,
+    .nav.is-open .nav__list {
+        display: flex;
+        align-items: center;
+        gap: var(--space-1);
+        max-height: none;
+        padding: 0;
+        overflow: visible;
+        visibility: visible;
+        transition: none;
+    }
+
+    .nav__list li + li {
+        border-top: none;
+    }
+
+    .nav__link {
+        position: relative;
+        padding: var(--space-2) var(--space-3);
+        font-size: var(--font-size-sm);
+    }
+
+    .nav__link:hover {
+        background: none;
+    }
+
+    /* Subrayado animado */
+    .nav__link::after {
+        content: "";
+        position: absolute;
+        left: var(--space-3);
+        right: var(--space-3);
+        bottom: 2px;
+        height: 2px;
+        background-color: var(--color-brand);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform var(--transition-fast);
+    }
+
+    .nav__link:hover::after,
+    .nav__link:focus-visible::after,
+    .nav__link[aria-current="page"]::after {
+        transform: scaleX(1);
+    }
+
+    /* --- Página principal --- */
+    .main-page {
+        padding: var(--space-8) var(--space-5);
+    }
+
+    .botones-container {
+        flex-direction: row;        /* los botones vuelven a estar en fila */
+        justify-content: center;
+        width: auto;
+        max-width: none;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, 1fr);   /* 3 tarjetas por fila */
+        max-width: var(--container-max);
+    }
+
+   
+}
+
+@media (min-width: 1024px) {
+    .container-header-inner {
+        column-gap: var(--space-6);
+        padding-inline: var(--space-6);
+    }
+
+    .logo {
+        width: 56px;
+        height: 56px;
+    }
+
+    .nav__list {
+        gap: var(--space-2);
+    }
+
+    .foto-wraper {
+        max-width: 420px;
+    }
+
+    /* --- Página principal en dos columnas --- */
+    .main-page {
+        display: grid;
+        grid-template-columns: minmax(0, 560px) minmax(0, 420px);
+        grid-template-areas:
+            "texto  foto"
+            "cards  cards";
+        justify-content: center;
+        align-items: center;
+        column-gap: var(--space-8);
+        row-gap: var(--space-8);
+        text-align: left;
+    }
+
+    .hero-texto {
+        grid-area: texto;
+        align-items: flex-start;    /* todo alineado a la izquierda */
+    }
+
+    .foto-wraper {
+        grid-area: foto;
+    }
+
+    .logo-video {
+        max-width: 420px;
+    }
+
+    .main-page-text {
+        margin-inline: 0;           /* en móvil estaba centrado con auto */
+    }
+
+    .botones-container,
+    .badges {
+        justify-content: flex-start;
+    }
+
+    .cards {
+        grid-area: cards;
+    }
+
+    /*Sección Sobre Mí*/
+
+    .sobre-mi {
+        display: grid;
+        grid-template-columns: minmax(0, 560px) minmax(0, 420px);
+        grid-template-areas:
+            "texto  foto";
+        justify-content: center;
+        align-items: center;
+        column-gap: var(--space-8);
+        row-gap: var(--space-8);
+        text-align: left;
+    }
+ 
+}
+
+/*Accesibilidad. Se reduce el movimiento*/
+
+@media (prefers-reduced-motion: reduce) {
+    .nav__list,
+    .nav.is-open .nav__list {
+        transition: none;
+    }
+}
