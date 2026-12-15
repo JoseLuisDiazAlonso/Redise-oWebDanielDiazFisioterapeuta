@@ -211,6 +211,7 @@ html {
     width: 100%;
     max-width: 280px;            /* el wrapper mide lo mismo que el vídeo */
     margin-inline: auto;
+    box-shadow: var(--shadow);
 }
 
 .logo-video {
@@ -326,6 +327,7 @@ html {
     gap: var(--space-3);
     width: 100%;
     max-width: 22rem;
+   
 }
 
 /* Estilos comunes a los dos botones */
@@ -518,6 +520,10 @@ html {
     color: var(--color-brand);
 }
 
+#subTituloSobreMi {
+    color: var(--color-ink);
+}
+
 .contenidoSobreMi {
     max-width: 40ch;                /* unos 40 caracteres por línea: se lee mejor */
     margin: var(--space-4) auto 0;
@@ -599,6 +605,55 @@ html {
 
 .badge__number.numero-paso {
     color: var(--color-brand-deep);
+}
+
+/*----Sección de Tratamientos----*/
+
+.listadoTratamientos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+    padding: var(--space-8) var(--container-gutter);
+    text-align: center;
+    background: var(--color-mint);
+    border-radius: var(--radius-lg);
+}
+
+.gruposTratamientos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-7);
+    width: 100%;
+}
+
+.grupo .cards {
+    margin-inline: auto;
+}
+
+.grupo .card {
+    align-content: center; /*título y texto siempre juntos, aunque la tarjeta se estire */
+}
+
+.listadoTratamientos .badges {
+    justify-content: center;
+}
+
+.tituloSeccion {
+    color: var(--color-brand);
+}
+
+.secciónTexto {
+    color: var(--color-muted);
+}
+
+.badge a {
+    text-decoration: none;
+    color: var(--color-ink);
+}
+
+#badge_todos a {
+    background: var(--color-white);
 }
 
 /* ========== TABLETS, PORTÁTILES Y SOBREMESA ========== */
@@ -692,6 +747,17 @@ html {
         max-width: var(--container-max);
     }
 
+    .grupo .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center; /*Para centrar las tarjetas sueltas*/
+        max-width: 56rem;
+    }
+
+    .grupo .card {
+        flex: 0 0 calc((100% - var(--space-4)) / 2); /*Distribución de 2 por fila*/
+    }
+
    
 }
 
@@ -766,8 +832,7 @@ html {
         column-gap: var(--space-8);
         row-gap: var(--space-8);
         text-align: left;
-    }
- 
+    } 
 }
 
 /*Accesibilidad. Se reduce el movimiento*/
