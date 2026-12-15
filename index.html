@@ -79,9 +79,8 @@
         <ul id="nav-menu" class="nav__list">
           <li><a href="#main-page" class="nav__link">Inicio</a></li>
           <li><a href="#sobre-mi" class="nav__link">Sobre mí</a></li>
-          <li><a href="#informacionSesion" class="nav__link">¿Cómo trabajamos?</a></li>
           <li><a href="#tratamientos" class="nav__link">Tratamientos</a></li>
-          <li><a href="#reseñas" class="nav__link">Reseñas</a></li>
+          <li><a href="#informacionSesion" class="nav__link">¿Cómo trabajamos?</a></li>
           <li><a href="#contacto" class="nav__link nav__link--cta">Contacto</a></li>
         </ul>
       </nav>
@@ -227,7 +226,7 @@
       <div class=" contenidoSobreMi">
         <!--Título y Texto-->
         <p id="tituloSobreMi">SOBRE MÍ</p>
-        <h2>Daniel Díaz, fisioterapia y osteopatía</h2>
+        <h2 id="subTituloSobreMi">Daniel Díaz, fisioterapia y osteopatía</h2>
         <p>Soy Diplomado en Fisioterapia. Llevo años acompañando a pacientes en su proceso de recuperación <br>
           y mejora de su calidad de vida, siempre con una visión humana, cercana y comprometida.
         </p>
@@ -252,6 +251,224 @@
     </section>
 
     <!--Primera Sesión-->
+    <div class="section-divider" aria-hidden="true">
+      <svg class="section-divider__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+      </svg>
+    </div>
+
+    <!--Listado de tratamientos-->
+
+    <section class="listadoTratamientos" id="tratamientos">
+      <div class="seccionTexto">
+        <p class="tituloSeccion">TRATAMIENTOS</p>
+        <h2>¿En que te puedo ayudar?</h2>
+        <p>Combino terapia manual, osteopatía y ejercicio personalizado según el origen de cada molestia.</p>
+      </div>
+      <div class="listarioCategorias">
+        <ul class="badges">
+          <li class="badge" id="badge_todos"><a href="#todos">Todos</a></li>
+          <li class="badge"><a href="#dolorMusculoesqueletico">Dolor musculoesquelético</a></li>
+          <li class="badge"><a href="#cabezaYMandibula">Cabeza y mandíbula</a></li>
+          <li class="badge"><a href="#digestivo">Digestivo</a></li>
+          <li class="badge"><a href="#lesiones">Lesiones</a></li>
+        </ul>
+      </div>
+
+      <div class="gruposTratamientos" id="todos">
+        <!-- Aquí se mostrarán los tratamientos según la categoría seleccionada -->
+        <section class="grupo" id="dolorMusculoesqueletico">
+          <h2>Dolor Musculoesquelético</h2>
+          <ul class="cards">
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Lumbalgia</h2>
+              <a class="card__text">El dolor de espalda es una de las molestias más comunes y puede tener diversas
+                causas.
+                <br>
+                Ver mas...</a>
+            </li>
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Ciática</h2>
+              <a class="card__text">La ciática se caracteriza por un dolor que irradia desde la zona lumbar hacia la
+                pierna,
+                debido a la irritación del nervio ciático.
+              </a>
+            </li>
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Dolor Miofascial</h2>
+              <a class="card__text">El dolor miofascial es una molestia que se origina en los <strong>músculos y en la
+                  fascia</strong> (el tejido conectivo que la rodea)</a>
+            </li>
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Artrosis</h2>
+              <a class="card__text">La artrosis es una enfermedad degenerativa de las articulaciones, caracterizada por
+                el
+                desgaste progresido del cartílago que las recubre.</a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="grupo" id="cabezaYMandibula">
+          <h2>Cabeza y Mandíbula</h2>
+          <ul class="cards">
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Alteración Temporomandibular</h2>
+              <a class="card__text">Es un trastorno que afecta el funcionamiento de la articulación mandibular y los
+                músculos que permiten hablar, masticar y abrir/cerrar la boca.</a>
+            </li>
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Cefalea</h2>
+              <a class="card__text">Es un dolor localizado en cualquier parte de la cabeza, en los diferentes tejidos de
+                la cavidad craneana.
+                Suele estar relacionada con el estrés, el cansancio o la tensiones musculares en cuello y mandíbula.
+              </a>
+            </li>
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Vértigo</h2>
+              <a class="card__text">El vértigo provoca una sensación de mareo o inestabilidad que puede deberse a
+                alteraciones del oído interno, problemas cervicales o desequilibrios del sistema nervioso.</a>
+            </li>
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Migraña</h2>
+              <a class="card__text">La migraña es un dolor más intenso y pulsátil, a menudo acompañado de sensibilidad a
+                la luz o al sonido,
+                y puede tener origen neurológico, hormonal o visceral.
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="grupo" id="digestivo">
+          <h2>Digestivo</h2>
+          <ul class="cards">
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Alteraciones Digestivas</h2>
+              <a class="card__text">Son disfunciones que afectan el sistema digestivo y pueden manifestarse de diversas
+                formas, como hinchazón, gases,
+                digestiones pesadas, reflujo, estreñimiento o diarrea.
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="grupo" id="lesiones">
+          <h2>Lesiones</h2>
+          <ul class="cards" id="lesiones">
+            <li class="card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#10100f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-massage">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M8 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                <path d="M4 22l4 -2v-3h12" />
+                <path d="M11 20h9" />
+                <path d="M8 14l3 -2l1 -4c3 1 3 4 3 6" />
+              </svg>
+              <h2 class="card__title">Esguince y Tendiditis</h2>
+              <a class="card__text">Un esguince es una lesión en los ligamentos que conectan los huesos entre si,
+                causada
+                generalmente por un estiramiento o torsión brusca.
+                Provoca dolor, inflamación y dificultad para mover la articulación afectada.
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- Separador entre secciones con el mismo fondo -->
     <div class="section-divider" aria-hidden="true">
       <svg class="section-divider__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
