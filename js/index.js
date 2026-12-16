@@ -38,3 +38,24 @@ document.addEventListener('click', (e) => {
 desktop.addEventListener('change', (e) => {
     if (e.matches) setOpen(false);
 });
+
+/**-----Función para mostrar la ubicación en maps----- */
+
+function initMap() {
+    //Coordenadas para la ubicación deseada
+    const location = {lat:40.33075, lng:-3.83885}
+
+    //Creamos el mapa
+    const map = new google.maps.Map(document.getElementById("map"),{
+        zoom: 15,
+        center: location,
+        mapId: "DEMO_MAP_ID", //Es obligatorio para AdvancedMarkerElement
+    });
+
+    //Añadimos un marcador en la ubicación
+    new google.maps.marker.AdvancedMarkerElement ({
+        position:location,
+        map:map,
+        title: "C/Pablo Picasso, 3, Alcorcón (Madrid)"
+    });
+}
