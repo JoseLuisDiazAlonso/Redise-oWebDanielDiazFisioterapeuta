@@ -516,7 +516,7 @@ html {
     border-radius: 20px;
 }
 
-#tituloSobreMi {
+.tituloSobreMi {
     color: var(--color-brand);
 }
 
@@ -562,26 +562,19 @@ html {
     flex-direction: column;
     align-items: center;
     gap: var(--space-1);
-    padding: var(--space-1) var(--container-gutter);
+    padding: var(--space-8) var(--container-gutter);
     text-align: center;
     background: var(--color-mint);
     border-radius: var(--radius-lg);
 }
 .primeraVisita h2 {
     margin: 0;
-    font-family: var(--font-heading);
-    font-weight: var(--font-weight-extrabold);
-    font-size: var(--font-size-h3);
-    line-height: var(--line-height-tight);
-    letter-spacing: var(--letter-spacing-tight);
-    color: var(--color-ink);
+    
 }
 
 .primeraVisita p {
     margin: 0;
-    font-size: var(--font-size-sm);
-    line-height: 1.5;
-    color: var(--color-muted);
+    
 }
 
 .cardSesion {
@@ -654,6 +647,41 @@ html {
 
 #badge_todos a {
     background: var(--color-white);
+}
+
+/*-----Contacto-----*/
+
+#map {
+    width: 100%;
+    height: 400px;
+    border-radius: var(--radius-lg);
+    gap: var(--space-1);
+    padding: var(--space-1) var(--container-gutter);
+    margin: 5px;
+}
+
+.seccionContacto {
+    display: flex;
+    flex-direction: column;
+    background: var(--color-mint);
+    border-radius: var(--radius-lg);
+    gap: var(--space-1);
+    padding: var(--space-8) var(--container-gutter);
+    text-align: center;
+}
+
+.contacto-texto {
+    display: flex;
+     flex-direction: column;
+     gap: var(--space-2);
+}
+
+.seccionContacto h2 {
+    margin: 0;
+}
+
+.seccionContacto p {
+    margin: 0;
 }
 
 /* ========== TABLETS, PORTÁTILES Y SOBREMESA ========== */
@@ -833,6 +861,37 @@ html {
         row-gap: var(--space-8);
         text-align: left;
     } 
+
+    /*Sección contacto*/
+
+    .seccionContacto {
+        display: grid;
+        grid-template-columns: minmax(0, 560px) minmax(0, 420px);
+        grid-template-areas:
+            "texto mapa"
+            "cards mapa";
+        justify-content: center;
+        align-items: start;
+        column-gap: var(--space-8);
+        row-gap: var(--space-5);
+        text-align: left;
+    }
+
+    .contacto-texto {
+        grid-area: texto;
+        text-align: center;
+    }
+
+    .posicion {
+        grid-area: mapa;
+    }
+    .seccionContacto .cards {
+        grid-template-columns: 1fr; /*Una tarjeta debajo de la otra*/
+    } 
+    
+    #map {
+        margin-top: 105px;
+    }
 }
 
 /*Accesibilidad. Se reduce el movimiento*/
