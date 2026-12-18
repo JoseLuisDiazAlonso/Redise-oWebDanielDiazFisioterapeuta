@@ -628,6 +628,10 @@ html {
     align-content: center; /*título y texto siempre juntos, aunque la tarjeta se estire */
 }
 
+.grupo a {
+    text-decoration: none;
+}
+
 .listadoTratamientos .badges {
     justify-content: center;
 }
@@ -852,6 +856,60 @@ html {
     text-underline-offset: 3px;
 }
 
+.cuadroBotones {
+   display: flex;
+   flex-direction: column;
+   bottom: 20px;
+   left: 20px;
+   position: fixed;
+   z-index: 1000;
+   gap: var(--space-2);
+    
+}
+
+.icono_whatsapp svg {
+    width: 40px;
+    height: 40px;
+    
+}
+
+.iconoCita svg {
+    width: 40px;
+    height: 40px;
+}
+
+.iconoCita p {
+    color: var(--color-muted);
+
+}
+
+.icono_whatsapp a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1;
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--color-ink);
+}
+
+.iconoCita a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1;
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--color-ink);
+}
 /* ========== TABLETS, PORTÁTILES Y SOBREMESA ========== */
 
 @media (min-width: 768px) {
