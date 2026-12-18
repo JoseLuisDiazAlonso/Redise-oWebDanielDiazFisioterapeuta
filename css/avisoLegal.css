@@ -1,0 +1,130 @@
+/*Base*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-mint);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--color-ink);
+    margin: 10px;
+    padding: var(--space-2);
+    text-align: justify;
+}
+
+/* Que el header fijo no tape el principio de las secciones al usar los enlaces del menú */
+html {
+    scroll-padding-top: calc(var(--header-height) + var(--space-4));
+}
+
+/*Header móvil*/
+
+/* Cabecera fija arriba, blanca translúcida con desenfoque */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: var(--z-header);
+    background-color: rgba(255, 255, 255, 0.88);
+    -webkit-backdrop-filter: saturate(180%) blur(12px);
+    backdrop-filter: saturate(180%) blur(12px);
+    border-bottom: 1px solid var(--color-line);
+}
+
+.container-header-inner {
+    display: flex;
+    flex-wrap: wrap; /*Permite bajar el contenido a otra fila*/
+    align-items: center;
+    column-gap: var(--space-3);
+    row-gap: 0;
+    min-height: var(--header-height);
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--container-gutter);
+}
+
+/*marca-login y nombre*/
+
+.title-group {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    flex: 1;            /* ocupa el espacio libre y empuja el botón a la derecha */
+    min-width: 0;       /* permite recortar el texto si no cabe */
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: var(--radius-circle);
+    background-color: var(--color-mint);
+    box-shadow: 0 0 0 3px var(--color-mint), var(--shadow-sm); /* aro menta */
+}
+
+.title-subgroup {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-extrabold);
+    font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+    line-height: var(--line-height-tight);
+    letter-spacing: var(--letter-spacing-tight);
+    color: var(--color-ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.subtext {
+    margin: 2px 0 0;
+    font-size: 0.6875rem; /* 11px */
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.3;
+    letter-spacing: var(--letter-spacing-wide);
+    text-transform: uppercase;
+    color: var(--color-brand-deep);
+    white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+    /* --- Header --- */
+    .container-header-inner {
+        flex-wrap: nowrap;          /* en escritorio, todo en una fila */
+        column-gap: var(--space-5);
+        padding-inline: var(--space-5);
+    }
+
+    .logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .subtext {
+        font-size: var(--font-size-xs);
+    }
+
+}
+
+@media (min-width: 1024px) {
+    .container-header-inner {
+        column-gap: var(--space-6);
+        padding-inline: var(--space-6);
+    }
+
+    .logo {
+        width: 56px;
+        height: 56px;
+    }
+}
